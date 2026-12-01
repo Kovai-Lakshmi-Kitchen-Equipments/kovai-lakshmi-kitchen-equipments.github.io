@@ -309,16 +309,17 @@ body { background: var(--bg); }
 .pb-grid figcaption { font-size: 13px; margin-top: 6px; }
 
 /* Cards with pictures */
-.pb-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2.4vw, 24px); }
-.pb-cards.cols-2 .pb-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.pb-cards.cols-4 .pb-card-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+/* compact cards: each card tops out at 300px (260px for 4 columns) and the group is centred, so pictures stay small on big screens */
+.pb-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: clamp(14px, 2.4vw, 24px); }
+.pb-cards.cols-2 .pb-card-grid { grid-template-columns: repeat(2, minmax(0, 300px)); }
+.pb-cards.cols-4 .pb-card-grid { grid-template-columns: repeat(4, minmax(0, 260px)); }
 .pb-cards > h2 + .pb-card-grid { margin-top: 20px; }
 .pb-card { display: flex; flex-direction: column; background: #ffffff; border-radius: 12px; overflow: hidden; transition: var(--trans); }
 .pb-cards.style-shadow .pb-card { box-shadow: var(--shadow); }
 .pb-cards.style-outline .pb-card { border: 1.5px solid #e6e6e6; }
 .pb-cards.style-tint .pb-card { background: var(--red-light); }
 .pb-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(218, 0, 0, .28); }
-.pb-card-img img { aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0; }
+.pb-card-img img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 0; }
 .pb-card-body { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; font-size: 16px; line-height: 1.7; }
 .pb-card-body h3 { margin: 0; font-size: 19px; line-height: 1.35; color: var(--dark); }
 .pb-card-link { margin-top: auto; font-weight: 700; color: var(--primary); text-decoration: none !important; font-family: inherit; }
@@ -392,7 +393,7 @@ body { background: var(--bg); }
 .related-post h3 { padding: 14px 16px 18px; font-size: 17px; line-height: 1.4; font-family: Georgia, 'Times New Roman', Times, serif; color: var(--dark); }
 @media (max-width: 900px) {
   .related-posts .related-grid { grid-template-columns: repeat(2, 1fr); }
-  .pb-card-grid, .pb-cards.cols-4 .pb-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pb-card-grid, .pb-cards.cols-4 .pb-card-grid { grid-template-columns: repeat(2, minmax(0, 300px)); }
   .pb-gallery.cols-4 .pb-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
@@ -402,7 +403,7 @@ body { background: var(--bg); }
 @media (max-width: 560px) {
   .post-content { font-size: 16.5px; }
   .related-posts .related-grid { grid-template-columns: 1fr; }
-  .pb-card-grid, .pb-cards.cols-2 .pb-card-grid, .pb-cards.cols-4 .pb-card-grid { grid-template-columns: 1fr; }
+  .pb-card-grid, .pb-cards.cols-2 .pb-card-grid, .pb-cards.cols-4 .pb-card-grid { grid-template-columns: minmax(0, 340px); }
   .pb-grid, .pb-gallery.cols-3 .pb-grid, .pb-gallery.cols-4 .pb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pb-gallery.cols-2 .pb-grid { grid-template-columns: 1fr; }
   .yt-lite .yt-play { width: 60px; height: 42px; }
