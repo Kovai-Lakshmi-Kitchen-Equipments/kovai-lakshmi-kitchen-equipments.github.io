@@ -12,7 +12,7 @@ Coimbatore (Kovai) is known across India as the home of the wet grinder and Kova
 - [Hotel & Kitchen Equipment | Kovai Lakshmi Grinders](https://kovailakshmi.in/hotel-equipment/): Commercial kitchen machines for hotels, restaurants, canteens and catering units, made by Kovai Lakshmi Grinders in Coimbatore. The range covers tilting, conventional and instant rice grinders, atta kneaders, chapathi and idiyappam machines, vegetable, potato, garlic, chilli and onion machines, gravy machines, cook woks, dosa tawas, bain maries and meat mincers. (26 machines)
 - [Bakery Equipment | Kovai Lakshmi Grinders](https://kovailakshmi.in/bakery-equipment/): Machines for sweet shops, bakeries and snack makers, built by Kovai Lakshmi Grinders in Coimbatore. Choose from ladoo, murukku, adhirasam, namkeen and halwa making machines, dough sheeters, planetary mixers, bread slicers, deep fryers and batch fryers, along with chips and french fries cutters, oil dryers, masala coating, popcorn, cotton candy, cream separator and band sealing machines. (23 machines)
 - [Agri Machineries | Kovai Lakshmi Grinders](https://kovailakshmi.in/agri-machineries/): Processing machines for grains, pulses, spices and oil seeds from Kovai Lakshmi Grinders, Coimbatore. The range includes destoners, hullers, husk removers, urad dal skin removers, vibro shifters, pulverizers, uruli roasting machines, tray dryers, garlic bulb breakers, coconut milk extractors and oil expellers including the traditional wooden chekku. (15 machines)
-- Domestic Equipment: an online shop for domestic equipment is being set up at https://shopping.kovailakshmi.in/ (not open yet).
+- [Domestic Equipment](https://shopping.kovailakshmi.in/): the online shop for domestic grinders. Models are Table Top Grinder (2 and 3 Liter), Tilting Wet Grinder (2 and 3 Litre) and Stainless Steel Tilting Grinder (2 and 3 Liter), with colour options on the table top and tilting models.
 
 ## Hotel & Kitchen Equipment
 
@@ -103,7 +103,6 @@ Each product page has the full technical specifications, product information, ho
 ## Latest Resources
 
 <!-- RESOURCES:START (filled by the website admin when posts are published) -->
-- [How to Maintain Your Table Top Wet Grinder for Long-Lasting Performance](https://kovailakshmi.in/resources/how-to-maintain-your-table-top-wet-grinder-for-long-lasting-performance/): Every South Indian kitchen depends on fresh, soft batter for daily idlis and dosas and your wet grinder does all the hard work behind the scenes. Buying the… (Blog, 2 Dec 2026)
 - [Highlights of - Murukku Machine](https://kovailakshmi.in/resources/highlights-of-murukku-machine/): Crunchy, golden murukku is one of South India's most loved snacks, enjoyed at festivals,weddings and teatime alike. But pressing murukku by hand is slow,… (Blog, 12 Nov 2026)
 <!-- RESOURCES:END -->
 
