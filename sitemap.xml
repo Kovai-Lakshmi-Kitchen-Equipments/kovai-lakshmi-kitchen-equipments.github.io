@@ -1,8 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kovailakshmi.in/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/LOGO/KOVAI%20LAKSHMI%20GRINDERS%20LOGO.png</image:loc>
+      <image:title>Kovai Lakshmi Grinders Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/LOGO/FAVICON.png</image:loc>
+      <image:title>Kovai Lakshmi Grinders Favicon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/LOGO/LOGO-share.jpg</image:loc>
+      <image:title>Kovai Lakshmi Grinders Logo</image:title>
+      <image:caption>Kovai Lakshmi Grinders, Coimbatore - manufacturer of commercial wet grinders, kitchen, bakery and food preparation machines. Trusted quality since 1983.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Ball-Cutting-Machine.jpg</image:loc>
+      <image:title>Chapathi Ball Cutting Machine</image:title>
+      <image:caption>Chapathi Ball Cutting Machine - Output Capacity: 1000 Dough Balls per Hour (Approx.), Motor Power: 0.5 HP to 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Pressing-Machine.jpg</image:loc>
+      <image:title>Chapathi Pressing Machine</image:title>
+      <image:caption>Chapathi Pressing Machine - Capacity: 500 chapathis per hour (depending on size &amp; dough), Power Requirement: 1 HP motor. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Ladoo-Making-Machine.jpg</image:loc>
+      <image:title>Ladoo Making Machine</image:title>
+      <image:caption>Ladoo Making Machine - Capacity: 700 - 800 ladoos per hour, Roller Motor: 1/2 HP motor with gearbox, Compressor: 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Murukku-Making-Machine-Advanced-Type.jpg</image:loc>
+      <image:title>Murukku Making Machine - Advanced Type</image:title>
+      <image:caption>Murukku Making Machine - Advanced Type - Capacity: 80 - 120 kg per hour (approx.). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Adhirasam-Thattavadai-Making-Machine.jpg</image:loc>
+      <image:title>Adhirasam Making Machine / Thattavadai Machine</image:title>
+      <image:caption>Adhirasam Making Machine / Thattavadai Machine - Capacity: 80 - 100 pieces per hour (approx.), Hopper Capacity: 15 kg. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cook-Wok-Machine.jpg</image:loc>
+      <image:title>Cook Wok Machine</image:title>
+      <image:caption>Cook Wok Machine - Capacity: 20 to 200 liters, Motor Power: 1 HP to 3 HP, Material: Food-grade Stainless Steel. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Halwa-Making-Machine.jpg</image:loc>
+      <image:title>Halwa Making Machine</image:title>
+      <image:caption>Halwa Making Machine - Capacity: 30 kg/batch (depending on model), Motor: 1 HP to 3 HP (as per capacity), Length: 2 feet. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cyclone-Pulveriser.jpg</image:loc>
+      <image:title>Cyclone Pulverizer</image:title>
+      <image:caption>Cyclone Pulverizer - Capacity: 100 - 150 kg per hour (varies by material and mesh size), Motor Power: 10 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Urad-Dhal-Skin-Removal-Machine.jpg</image:loc>
+      <image:title>Urad Dal Skin Removal Machine</image:title>
+      <image:caption>Urad Dal Skin Removal Machine - Capacity: 1 ton per day, Output: 95 - 98% skin removal efficiency with minimal wastage. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Vegetable-Cutter.jpg</image:loc>
+      <image:title>Vegetable Cutter</image:title>
+      <image:caption>Vegetable Cutter - Capacity: 100 - 200 kg/hr (depending on model), Motor: 0.5 HP - 1 HP (single-phase / three-phase). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cooling-Conveyor-Systems-For-Chapati.jpg</image:loc>
+      <image:title>Cooling Conveyor</image:title>
+      <image:caption>Cooling Conveyor - Capacity: Depends on production line setup, Motor Power: 1 HP, Voltage: 220 - 240 V / Single Phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Plate-Mill-Pulveriser.jpg</image:loc>
+      <image:title>Plate Mill Pulverizer</image:title>
+      <image:caption>Plate Mill Pulverizer - Capacity: 80 kg per hour (5 HP); 100 kg per hour (7.5 HP), Motor Power: 5 HP and 7.5 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/about-us/</loc>
@@ -23,270 +97,910 @@
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/commercial-tilting-grinder.jpg</image:loc>
+      <image:title>Commercial Tilting Grinder</image:title>
+      <image:caption>Commercial Tilting Grinder - Capacity: Available in 5L, 7L, 10L, 15L, 20L and 30L models. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Conventional-Grinder.jpg</image:loc>
+      <image:title>Conventional Grinder</image:title>
+      <image:caption>Conventional Grinder - Capacity: Available in 5L, 10L, 15L and 20L models, Output: Uniform, smooth and fluffy batter. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Instant-Rice-Grinder-Model-2.jpg</image:loc>
+      <image:title>Instant Rice Grinder Model (2)</image:title>
+      <image:caption>Instant Rice Grinder Model (2) - Capacity: 40 - 60 kg/hr (approx.), Output: Fine, uniform batter instantly. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Instant-Rice-Grinder-Model-GEM.jpg</image:loc>
+      <image:title>Instant Rice Grinder (GEM Model)</image:title>
+      <image:caption>Instant Rice Grinder (GEM Model) - Capacity: 80 - 90 kg/hr (approx.), Output: Fine, uniform batter instantly. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Rice-Washer.jpg</image:loc>
+      <image:title>Rice Washer</image:title>
+      <image:caption>Rice Washer - Capacity: 20 - 50 kg per batch (depending on model), Motor: 0.5 HP - 1 HP (as per capacity). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Vegetable-Cutter.jpg</image:loc>
+      <image:title>Vegetable Cutter</image:title>
+      <image:caption>Vegetable Cutter - Capacity: 100 - 200 kg/hr (depending on model), Motor: 0.5 HP - 1 HP (single-phase / three-phase). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Pulverizer-Machine.jpg</image:loc>
+      <image:title>Pulverizer Machine</image:title>
+      <image:caption>Pulverizer Machine - Output Capacity: 20 - 150 kg/hr, Motor Power: 2 HP to 10 HP, Material: Stainless Steel Body. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Sugarcane-Juicer-Machine.jpg</image:loc>
+      <image:title>Sugarcane Juice Extractor Machine</image:title>
+      <image:caption>Sugarcane Juice Extractor Machine - Output Capacity: 150 - 400 glasses per hour, Motor Power: 0.5 HP to 2 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Gravy-Machine.jpg</image:loc>
+      <image:title>Gravy Machine</image:title>
+      <image:caption>Gravy Machine - Output Capacity: 20 - 150 kg/hr, Motor Power: 1 HP to 5 HP, Material: Stainless Steel Body. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Coconut-Scraper-Machine.jpg</image:loc>
+      <image:title>Coconut Scraper Machine</image:title>
+      <image:caption>Coconut Scraper Machine - Output Capacity: 10 - 60 coconuts per hour, Motor Power: 0.25 HP to 1 HP, Voltage: 220V / 50Hz. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cook-Wok-Machine.jpg</image:loc>
+      <image:title>Cook Wok Machine</image:title>
+      <image:caption>Cook Wok Machine - Capacity: 20 to 200 liters, Motor Power: 1 HP to 3 HP, Material: Food-grade Stainless Steel. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Commercial-Mixie.jpg</image:loc>
+      <image:title>Commercial Mixie</image:title>
+      <image:caption>Commercial Mixie - Jar Capacity: 2 to 10 liters, Motor Power: 1 HP to 3 HP Heavy Duty Motor. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Garlic-Peeler-Machine.jpg</image:loc>
+      <image:title>Garlic Peeler Machine</image:title>
+      <image:caption>Garlic Peeler Machine - Capacity: 10 kg/hr to 50 kg/hr, Motor Power: 0.5 HP to 2 HP, Material: Stainless Steel Body. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Pressing-Machine-Small-Model.jpg</image:loc>
+      <image:title>Chapathi Pressing Machine (Small Model)</image:title>
+      <image:caption>Chapathi Pressing Machine (Small Model) - Output Capacity: 100 Chapathis per Hour (Approx.), Motor Power: 0.5 HP to 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Ball-Cutting-Machine.jpg</image:loc>
+      <image:title>Chapathi Ball Cutting Machine</image:title>
+      <image:caption>Chapathi Ball Cutting Machine - Output Capacity: 1000 Dough Balls per Hour (Approx.), Motor Power: 0.5 HP to 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Pressing-Machine.jpg</image:loc>
+      <image:title>Chapathi Pressing Machine</image:title>
+      <image:caption>Chapathi Pressing Machine - Capacity: 500 chapathis per hour (depending on size &amp; dough), Power Requirement: 1 HP motor. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cooling-Conveyor-Systems-For-Chapati.jpg</image:loc>
+      <image:title>Cooling Conveyor</image:title>
+      <image:caption>Cooling Conveyor - Capacity: Depends on production line setup, Motor Power: 1 HP, Voltage: 220 - 240 V / Single Phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Idiyappam-making-machine.jpg</image:loc>
+      <image:title>Idiyappam Table Top Machine</image:title>
+      <image:caption>Idiyappam Table Top Machine - Capacity: 300 - 400 idiyappams per hour (approx., depending on dough consistency). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/commercial-potato-peeler-machine.jpg</image:loc>
+      <image:title>Potato Peeler Machine</image:title>
+      <image:caption>Potato Peeler Machine - Capacity: 10 kg to 30 kg per batch (customizable), Motor Power: 0.5 HP - 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Bain-Marie.jpg</image:loc>
+      <image:title>Bain Marie</image:title>
+      <image:caption>Bain Marie - Tank Capacity: 3, 4, 6 or 8 GN pans (customizable), Body Material: Stainless Steel (SS 304 Grade). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cutter-Mixer-Machine.jpg</image:loc>
+      <image:title>Cutter Mixer Machine</image:title>
+      <image:caption>Cutter Mixer Machine - Capacity: 5 liters to 20 liters (customizable), Motor Power: 1 HP - 3 HP (depending on model). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chilli-and-Onion-Cutter-Machine.jpg</image:loc>
+      <image:title>Chilli And Onion Cutter Machine</image:title>
+      <image:caption>Chilli And Onion Cutter Machine - Capacity: 40 kg to 200 kg per hour (depending on model), Operation: Semi-Automatic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Meat-Mincer-Machine.jpg</image:loc>
+      <image:title>Meat Mincer Machine</image:title>
+      <image:caption>Meat Mincer Machine - Capacity: 30 kg to 300 kg per hour (varies by model), Operation: Semi-Automatic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Commercial-Dosa-Tawa.jpg</image:loc>
+      <image:title>Dosa Tawa</image:title>
+      <image:caption>Dosa Tawa - Cooking Capacity: 6 - 8 dosas at a time on a 3 × 2 ft plate (approx.), Model: Basic Dosa Tawa. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cone-Model-Instant-Rice-Grinder.jpg</image:loc>
+      <image:title>Cone Model Instant Rice Grinder</image:title>
+      <image:caption>Cone Model Instant Rice Grinder - Capacity: 40 - 50 kg per hour, Motor Power: 1.5 HP or 2 HP (depending on model). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Atta-Kneader.jpg</image:loc>
+      <image:title>Atta Kneader</image:title>
+      <image:caption>Atta Kneader - Motor Power: 0.5 HP (3 kg and 5 kg), 1 HP (10 kg), 1.5 HP (15 kg), 2.5 HP (20 kg and 25 kg), 3 HP (30 kg). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Ladoo-Making-Machine.jpg</image:loc>
+      <image:title>Ladoo Making Machine</image:title>
+      <image:caption>Ladoo Making Machine - Capacity: 700 - 800 ladoos per hour, Roller Motor: 1/2 HP motor with gearbox, Compressor: 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Dough-Sheeter-Machine.jpg</image:loc>
+      <image:title>Dough Sheeter Machine</image:title>
+      <image:caption>Dough Sheeter Machine - Production Capacity: 25 kg/hr, Motor: 3 HP, single phase, Thickness: Adjustable. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Batch-Fryer-Machine.jpg</image:loc>
+      <image:title>Batch Fryer Machine</image:title>
+      <image:caption>Batch Fryer Machine - Capacity: 50 liters, Material: 304 food grade steel, Attachment: Panel box attached. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Murukku-Making-Machine-Basic-Model.jpg</image:loc>
+      <image:title>Murukku Making Machine - Basic Model</image:title>
+      <image:caption>Murukku Making Machine - Basic Model - Capacity: 40 - 60 kg per hour (approx.), Output Type: Continuous or batch type. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Murukku-Making-Machine-Advanced-Type.jpg</image:loc>
+      <image:title>Murukku Making Machine - Advanced Type</image:title>
+      <image:caption>Murukku Making Machine - Advanced Type - Capacity: 80 - 120 kg per hour (approx.). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Adhirasam-Thattavadai-Making-Machine.jpg</image:loc>
+      <image:title>Adhirasam Making Machine / Thattavadai Machine</image:title>
+      <image:caption>Adhirasam Making Machine / Thattavadai Machine - Capacity: 80 - 100 pieces per hour (approx.), Hopper Capacity: 15 kg. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Namkeen-Machine-Fan-Model.jpg</image:loc>
+      <image:title>Namkeen Machine (Fan Model)</image:title>
+      <image:caption>Namkeen Machine (Fan Model) - Capacity: 30 kg/hr (approx.), Output: Uniform, crispy and oil-free namkeen, Weight: 78 kg. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Hydraulic-Namkeen-Machine.jpg</image:loc>
+      <image:title>Hydraulic Namkeen Machine</image:title>
+      <image:caption>Hydraulic Namkeen Machine - Production Capacity: 100 kg/hr, Motor Power: Up to 3 HP, Operation Type: Hydraulic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Ring-Murukku-Machine.jpg</image:loc>
+      <image:title>Ring Murukku Machine</image:title>
+      <image:caption>Ring Murukku Machine - Production Capacity: 50 kg/hr, Output: Evenly shaped, crispy and golden ring murukkus. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Halwa-Making-Machine.jpg</image:loc>
+      <image:title>Halwa Making Machine</image:title>
+      <image:caption>Halwa Making Machine - Capacity: 30 kg/batch (depending on model), Motor: 1 HP to 3 HP (as per capacity), Length: 2 feet. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Oil-Dryer-Machine.jpg</image:loc>
+      <image:title>Oil Dryer</image:title>
+      <image:caption>Oil Dryer - Capacity: 10 liters (approx. 3 - 4 kg per batch), Output: Quick and uniform oil removal in minutes. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Tapioca-Machine-Maravalli-Machine.jpg</image:loc>
+      <image:title>Tapioca Machine (Maravalli Machine)</image:title>
+      <image:caption>Tapioca Machine (Maravalli Machine) - Capacity: 100 - 150 kg/hr (approx.), Motor: 0.5 HP single-phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/French-Fries-Cutter-Machine.jpg</image:loc>
+      <image:title>French Fries Cutter Machine</image:title>
+      <image:caption>French Fries Cutter Machine - Capacity: 100 - 150 kg/hr (approx.), Output: Uniformly cut French fries with smooth edges. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Planetary-Mixer.jpg</image:loc>
+      <image:title>Planetary Mixer</image:title>
+      <image:caption>Planetary Mixer - Capacity: Available in 5L, 10L, 20L, 40L and 60L models, Motor: 0.5 HP - 3 HP (as per capacity). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Band-Sealing-Machine.jpg</image:loc>
+      <image:title>Band Sealing Machine</image:title>
+      <image:caption>Band Sealing Machine - Power: 500 W - 750 W, Material: Stainless Steel Body, Sealing Width: 5 - 12 mm (adjustable). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Banana-Slicer-Machine.jpg</image:loc>
+      <image:title>Banana Slicer Machine</image:title>
+      <image:caption>Banana Slicer Machine - Capacity: 100 - 200 kg/hr (depending on model), Output: Uniform banana slices ready for frying. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Potato-Chips-Wafer-Slicer-Machine.jpg</image:loc>
+      <image:title>Potato Wafer (Chips) Machine</image:title>
+      <image:caption>Potato Wafer (Chips) Machine - Capacity: 150 - 200 kg/hour (approx., depending on slice thickness). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Masala-Coating-Machine.jpg</image:loc>
+      <image:title>Masala Coating Machine</image:title>
+      <image:caption>Masala Coating Machine - Capacity: 10 kg to 30 kg per batch (depending on product type), Motor Power: 0.5 HP - 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Popcorn-Machine.jpg</image:loc>
+      <image:title>Popcorn Machine</image:title>
+      <image:caption>Popcorn Machine - Kettle Capacity: 250 g - 500 g per batch (approx. 3 - 5 minutes per batch), Output Capacity: 4 - 5 kg/hour. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cream-Separator-Machine.jpg</image:loc>
+      <image:title>Cream Separator Machine</image:title>
+      <image:caption>Cream Separator Machine - Tank Capacity: 10 liters, Output: High cream recovery with minimal milk loss. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Bread-Slicer-Machine.jpg</image:loc>
+      <image:title>Bread Slicer Machine</image:title>
+      <image:caption>Bread Slicer Machine - Capacity: 200 - 300 loaves per hour (approx.), Motor Power: 0.5 HP, Operation Type: Semi-Automatic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Deep-Fryer.jpg</image:loc>
+      <image:title>Deep Fryer</image:title>
+      <image:caption>Deep Fryer - Oil Tank Capacity: 10 to 30 litres (approx.), Heating Power: 3 kW to 6 kW (depending on model size). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cotton-Candy-Machine.jpg</image:loc>
+      <image:title>Cotton Candy Machine (Sugar Candy Machine)</image:title>
+      <image:caption>Cotton Candy Machine (Sugar Candy Machine) - Output: 100 - 150 cones per hour (approx., depending on operator). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Vibro-Shifter.jpg</image:loc>
+      <image:title>Vibro Shifter</image:title>
+      <image:caption>Vibro Shifter - Capacity: 100 - 500 kg/hr (varies with model), Motor: 1 HP to 2 HP, single or three phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Uruli-Roasting-Machine.jpg</image:loc>
+      <image:title>Uruli Roasting Machine</image:title>
+      <image:caption>Uruli Roasting Machine - Capacity: 10 kg to 100 kg per batch (based on model), Motor: 2 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Garlic-Bulb-Breaker-Machine.jpg</image:loc>
+      <image:title>Garlic Bulb Breaker Machine</image:title>
+      <image:caption>Garlic Bulb Breaker Machine - Capacity: 100 kg/hr, Output: 90 - 95% separation efficiency. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Urad-Dhal-Skin-Removal-Machine.jpg</image:loc>
+      <image:title>Urad Dal Skin Removal Machine</image:title>
+      <image:caption>Urad Dal Skin Removal Machine - Capacity: 1 ton per day, Output: 95 - 98% skin removal efficiency with minimal wastage. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Husk-Remover.jpg</image:loc>
+      <image:title>Husk Remover Machine</image:title>
+      <image:caption>Husk Remover Machine - Capacity: 50 kg/hr to 300 kg/hr (depending on model), Output: 95 - 98% husk removal efficiency. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Destoner-Machine.jpg</image:loc>
+      <image:title>Destoner Machine</image:title>
+      <image:caption>Destoner Machine - Capacity: 100 kg/hr to 1000 kg/hr (varies with model), Motor: 1 HP to 3 HP, single or three phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Huller-Machine.jpg</image:loc>
+      <image:title>Huller Machine</image:title>
+      <image:caption>Huller Machine - Capacity: 100 kg/hr to 1000 kg/hr (varies with model), Motor: 2 HP to 5 HP, single or three phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Oil-Expeller-Machine.jpg</image:loc>
+      <image:title>Oil Expeller Machine</image:title>
+      <image:caption>Oil Expeller Machine - Capacity: 10 kg to 100 kg per hour (varies by model), Material: Stainless Steel / Mild Steel. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Rotary-Oil-Expeller-Machine.jpg</image:loc>
+      <image:title>Rotary Oil Expeller Machine</image:title>
+      <image:caption>Rotary Oil Expeller Machine - Capacity: 15 to 25 kg per hour (varies by seed type), Oil Yield: 35% - 45% depending on seed. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Wooden-Chekku-Rotary-Oil-Expeller-Machine.jpg</image:loc>
+      <image:title>Wooden Chekku (Rotary Oil Expeller Machine)</image:title>
+      <image:caption>Wooden Chekku (Rotary Oil Expeller Machine) - Capacity: 15 - 25 kg per hour (varies with seed type). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Coconut-Milk-Extractor-Machine.jpg</image:loc>
+      <image:title>Coconut Milk Extractor Machine</image:title>
+      <image:caption>Coconut Milk Extractor Machine - Capacity: 20 kg to 200 kg per hour (varies by model). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cyclone-Pulveriser.jpg</image:loc>
+      <image:title>Cyclone Pulverizer</image:title>
+      <image:caption>Cyclone Pulverizer - Capacity: 100 - 150 kg per hour (varies by material and mesh size), Motor Power: 10 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Tray-Type-Pulveriser.jpg</image:loc>
+      <image:title>Tray Type Pulverizer</image:title>
+      <image:caption>Tray Type Pulverizer - Capacity: 30 - 80 kg per hour, depending on model and material, Motor Power: 2 HP, 3 HP and 5 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Plate-Mill-Pulveriser.jpg</image:loc>
+      <image:title>Plate Mill Pulverizer</image:title>
+      <image:caption>Plate Mill Pulverizer - Capacity: 80 kg per hour (5 HP); 100 kg per hour (7.5 HP), Motor Power: 5 HP and 7.5 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Tray-Dryer.jpg</image:loc>
+      <image:title>Tray Dryer</image:title>
+      <image:caption>Tray Dryer - Power Consumption: 800 W (10-tray); 1,000 W (12-tray), Tray Material: SS 304, Body Material: SS 201. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/ladoo-making-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Ladoo-Making-Machine.jpg</image:loc>
+      <image:title>Ladoo Making Machine</image:title>
+      <image:caption>Ladoo Making Machine - Capacity: 700 - 800 ladoos per hour, Roller Motor: 1/2 HP motor with gearbox, Compressor: 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/dough-sheeter-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Dough-Sheeter-Machine.jpg</image:loc>
+      <image:title>Dough Sheeter Machine</image:title>
+      <image:caption>Dough Sheeter Machine - Production Capacity: 25 kg/hr, Motor: 3 HP, single phase, Thickness: Adjustable. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/batch-fryer-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Batch-Fryer-Machine.jpg</image:loc>
+      <image:title>Batch Fryer Machine</image:title>
+      <image:caption>Batch Fryer Machine - Capacity: 50 liters, Material: 304 food grade steel, Attachment: Panel box attached. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/murukku-making-machine-basic-model/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Murukku-Making-Machine-Basic-Model.jpg</image:loc>
+      <image:title>Murukku Making Machine - Basic Model</image:title>
+      <image:caption>Murukku Making Machine - Basic Model - Capacity: 40 - 60 kg per hour (approx.), Output Type: Continuous or batch type. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/murukku-making-machine-advanced-type/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Murukku-Making-Machine-Advanced-Type.jpg</image:loc>
+      <image:title>Murukku Making Machine - Advanced Type</image:title>
+      <image:caption>Murukku Making Machine - Advanced Type - Capacity: 80 - 120 kg per hour (approx.). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/adhirasam-making-machine-thattavadai-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Adhirasam-Thattavadai-Making-Machine.jpg</image:loc>
+      <image:title>Adhirasam Making Machine / Thattavadai Machine</image:title>
+      <image:caption>Adhirasam Making Machine / Thattavadai Machine - Capacity: 80 - 100 pieces per hour (approx.), Hopper Capacity: 15 kg. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/namkeen-machine-fan-model/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Namkeen-Machine-Fan-Model.jpg</image:loc>
+      <image:title>Namkeen Machine (Fan Model)</image:title>
+      <image:caption>Namkeen Machine (Fan Model) - Capacity: 30 kg/hr (approx.), Output: Uniform, crispy and oil-free namkeen, Weight: 78 kg. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/hydraulic-namkeen-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Hydraulic-Namkeen-Machine.jpg</image:loc>
+      <image:title>Hydraulic Namkeen Machine</image:title>
+      <image:caption>Hydraulic Namkeen Machine - Production Capacity: 100 kg/hr, Motor Power: Up to 3 HP, Operation Type: Hydraulic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/ring-murukku-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Ring-Murukku-Machine.jpg</image:loc>
+      <image:title>Ring Murukku Machine</image:title>
+      <image:caption>Ring Murukku Machine - Production Capacity: 50 kg/hr, Output: Evenly shaped, crispy and golden ring murukkus. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/halwa-making-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Halwa-Making-Machine.jpg</image:loc>
+      <image:title>Halwa Making Machine</image:title>
+      <image:caption>Halwa Making Machine - Capacity: 30 kg/batch (depending on model), Motor: 1 HP to 3 HP (as per capacity), Length: 2 feet. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/oil-dryer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Oil-Dryer-Machine.jpg</image:loc>
+      <image:title>Oil Dryer</image:title>
+      <image:caption>Oil Dryer - Capacity: 10 liters (approx. 3 - 4 kg per batch), Output: Quick and uniform oil removal in minutes. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/tapioca-machine-maravalli-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Tapioca-Machine-Maravalli-Machine.jpg</image:loc>
+      <image:title>Tapioca Machine (Maravalli Machine)</image:title>
+      <image:caption>Tapioca Machine (Maravalli Machine) - Capacity: 100 - 150 kg/hr (approx.), Motor: 0.5 HP single-phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/french-fries-cutter-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/French-Fries-Cutter-Machine.jpg</image:loc>
+      <image:title>French Fries Cutter Machine</image:title>
+      <image:caption>French Fries Cutter Machine - Capacity: 100 - 150 kg/hr (approx.), Output: Uniformly cut French fries with smooth edges. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/planetary-mixer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Planetary-Mixer.jpg</image:loc>
+      <image:title>Planetary Mixer</image:title>
+      <image:caption>Planetary Mixer - Capacity: Available in 5L, 10L, 20L, 40L and 60L models, Motor: 0.5 HP - 3 HP (as per capacity). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/band-sealing-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Band-Sealing-Machine.jpg</image:loc>
+      <image:title>Band Sealing Machine</image:title>
+      <image:caption>Band Sealing Machine - Power: 500 W - 750 W, Material: Stainless Steel Body, Sealing Width: 5 - 12 mm (adjustable). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/commercial-tilting-grinder/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/commercial-tilting-grinder.jpg</image:loc>
+      <image:title>Commercial Tilting Grinder</image:title>
+      <image:caption>Commercial Tilting Grinder - Capacity: Available in 5L, 7L, 10L, 15L, 20L and 30L models. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/conventional-grinder/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Conventional-Grinder.jpg</image:loc>
+      <image:title>Conventional Grinder</image:title>
+      <image:caption>Conventional Grinder - Capacity: Available in 5L, 10L, 15L and 20L models, Output: Uniform, smooth and fluffy batter. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/instant-rice-grinder-model-2/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Instant-Rice-Grinder-Model-2.jpg</image:loc>
+      <image:title>Instant Rice Grinder Model (2)</image:title>
+      <image:caption>Instant Rice Grinder Model (2) - Capacity: 40 - 60 kg/hr (approx.), Output: Fine, uniform batter instantly. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/instant-rice-grinder-gem-model/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Instant-Rice-Grinder-Model-GEM.jpg</image:loc>
+      <image:title>Instant Rice Grinder (GEM Model)</image:title>
+      <image:caption>Instant Rice Grinder (GEM Model) - Capacity: 80 - 90 kg/hr (approx.), Output: Fine, uniform batter instantly. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/rice-washer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Rice-Washer.jpg</image:loc>
+      <image:title>Rice Washer</image:title>
+      <image:caption>Rice Washer - Capacity: 20 - 50 kg per batch (depending on model), Motor: 0.5 HP - 1 HP (as per capacity). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/vegetable-cutter/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Vegetable-Cutter.jpg</image:loc>
+      <image:title>Vegetable Cutter</image:title>
+      <image:caption>Vegetable Cutter - Capacity: 100 - 200 kg/hr (depending on model), Motor: 0.5 HP - 1 HP (single-phase / three-phase). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/banana-slicer-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Banana-Slicer-Machine.jpg</image:loc>
+      <image:title>Banana Slicer Machine</image:title>
+      <image:caption>Banana Slicer Machine - Capacity: 100 - 200 kg/hr (depending on model), Output: Uniform banana slices ready for frying. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/pulverizer-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Pulverizer-Machine.jpg</image:loc>
+      <image:title>Pulverizer Machine</image:title>
+      <image:caption>Pulverizer Machine - Output Capacity: 20 - 150 kg/hr, Motor Power: 2 HP to 10 HP, Material: Stainless Steel Body. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/sugarcane-juice-extractor-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Sugarcane-Juicer-Machine.jpg</image:loc>
+      <image:title>Sugarcane Juice Extractor Machine</image:title>
+      <image:caption>Sugarcane Juice Extractor Machine - Output Capacity: 150 - 400 glasses per hour, Motor Power: 0.5 HP to 2 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/gravy-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Gravy-Machine.jpg</image:loc>
+      <image:title>Gravy Machine</image:title>
+      <image:caption>Gravy Machine - Output Capacity: 20 - 150 kg/hr, Motor Power: 1 HP to 5 HP, Material: Stainless Steel Body. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/coconut-scraper-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Coconut-Scraper-Machine.jpg</image:loc>
+      <image:title>Coconut Scraper Machine</image:title>
+      <image:caption>Coconut Scraper Machine - Output Capacity: 10 - 60 coconuts per hour, Motor Power: 0.25 HP to 1 HP, Voltage: 220V / 50Hz. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/cook-wok-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cook-Wok-Machine.jpg</image:loc>
+      <image:title>Cook Wok Machine</image:title>
+      <image:caption>Cook Wok Machine - Capacity: 20 to 200 liters, Motor Power: 1 HP to 3 HP, Material: Food-grade Stainless Steel. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/commercial-mixie/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Commercial-Mixie.jpg</image:loc>
+      <image:title>Commercial Mixie</image:title>
+      <image:caption>Commercial Mixie - Jar Capacity: 2 to 10 liters, Motor Power: 1 HP to 3 HP Heavy Duty Motor. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/garlic-peeler-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Garlic-Peeler-Machine.jpg</image:loc>
+      <image:title>Garlic Peeler Machine</image:title>
+      <image:caption>Garlic Peeler Machine - Capacity: 10 kg/hr to 50 kg/hr, Motor Power: 0.5 HP to 2 HP, Material: Stainless Steel Body. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/chapathi-pressing-machine-small-model/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Pressing-Machine-Small-Model.jpg</image:loc>
+      <image:title>Chapathi Pressing Machine (Small Model)</image:title>
+      <image:caption>Chapathi Pressing Machine (Small Model) - Output Capacity: 100 Chapathis per Hour (Approx.), Motor Power: 0.5 HP to 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/chapathi-ball-cutting-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Ball-Cutting-Machine.jpg</image:loc>
+      <image:title>Chapathi Ball Cutting Machine</image:title>
+      <image:caption>Chapathi Ball Cutting Machine - Output Capacity: 1000 Dough Balls per Hour (Approx.), Motor Power: 0.5 HP to 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/chapathi-pressing-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chapathi-Pressing-Machine.jpg</image:loc>
+      <image:title>Chapathi Pressing Machine</image:title>
+      <image:caption>Chapathi Pressing Machine - Capacity: 500 chapathis per hour (depending on size &amp; dough), Power Requirement: 1 HP motor. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/cooling-conveyor/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cooling-Conveyor-Systems-For-Chapati.jpg</image:loc>
+      <image:title>Cooling Conveyor</image:title>
+      <image:caption>Cooling Conveyor - Capacity: Depends on production line setup, Motor Power: 1 HP, Voltage: 220 - 240 V / Single Phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/idiyappam-table-top-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Idiyappam-making-machine.jpg</image:loc>
+      <image:title>Idiyappam Table Top Machine</image:title>
+      <image:caption>Idiyappam Table Top Machine - Capacity: 300 - 400 idiyappams per hour (approx., depending on dough consistency). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/potato-peeler-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/commercial-potato-peeler-machine.jpg</image:loc>
+      <image:title>Potato Peeler Machine</image:title>
+      <image:caption>Potato Peeler Machine - Capacity: 10 kg to 30 kg per batch (customizable), Motor Power: 0.5 HP - 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/potato-wafer-chips-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Potato-Chips-Wafer-Slicer-Machine.jpg</image:loc>
+      <image:title>Potato Wafer (Chips) Machine</image:title>
+      <image:caption>Potato Wafer (Chips) Machine - Capacity: 150 - 200 kg/hour (approx., depending on slice thickness). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/masala-coating-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Masala-Coating-Machine.jpg</image:loc>
+      <image:title>Masala Coating Machine</image:title>
+      <image:caption>Masala Coating Machine - Capacity: 10 kg to 30 kg per batch (depending on product type), Motor Power: 0.5 HP - 1 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/bain-marie/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Bain-Marie.jpg</image:loc>
+      <image:title>Bain Marie</image:title>
+      <image:caption>Bain Marie - Tank Capacity: 3, 4, 6 or 8 GN pans (customizable), Body Material: Stainless Steel (SS 304 Grade). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/popcorn-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Popcorn-Machine.jpg</image:loc>
+      <image:title>Popcorn Machine</image:title>
+      <image:caption>Popcorn Machine - Kettle Capacity: 250 g - 500 g per batch (approx. 3 - 5 minutes per batch), Output Capacity: 4 - 5 kg/hour. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/cutter-mixer-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cutter-Mixer-Machine.jpg</image:loc>
+      <image:title>Cutter Mixer Machine</image:title>
+      <image:caption>Cutter Mixer Machine - Capacity: 5 liters to 20 liters (customizable), Motor Power: 1 HP - 3 HP (depending on model). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/vibro-shifter/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Vibro-Shifter.jpg</image:loc>
+      <image:title>Vibro Shifter</image:title>
+      <image:caption>Vibro Shifter - Capacity: 100 - 500 kg/hr (varies with model), Motor: 1 HP to 2 HP, single or three phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/uruli-roasting-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Uruli-Roasting-Machine.jpg</image:loc>
+      <image:title>Uruli Roasting Machine</image:title>
+      <image:caption>Uruli Roasting Machine - Capacity: 10 kg to 100 kg per batch (based on model), Motor: 2 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/cream-separator-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cream-Separator-Machine.jpg</image:loc>
+      <image:title>Cream Separator Machine</image:title>
+      <image:caption>Cream Separator Machine - Tank Capacity: 10 liters, Output: High cream recovery with minimal milk loss. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/garlic-bulb-breaker-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Garlic-Bulb-Breaker-Machine.jpg</image:loc>
+      <image:title>Garlic Bulb Breaker Machine</image:title>
+      <image:caption>Garlic Bulb Breaker Machine - Capacity: 100 kg/hr, Output: 90 - 95% separation efficiency. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/urad-dal-skin-removal-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Urad-Dhal-Skin-Removal-Machine.jpg</image:loc>
+      <image:title>Urad Dal Skin Removal Machine</image:title>
+      <image:caption>Urad Dal Skin Removal Machine - Capacity: 1 ton per day, Output: 95 - 98% skin removal efficiency with minimal wastage. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/husk-remover-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Husk-Remover.jpg</image:loc>
+      <image:title>Husk Remover Machine</image:title>
+      <image:caption>Husk Remover Machine - Capacity: 50 kg/hr to 300 kg/hr (depending on model), Output: 95 - 98% husk removal efficiency. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/destoner-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Destoner-Machine.jpg</image:loc>
+      <image:title>Destoner Machine</image:title>
+      <image:caption>Destoner Machine - Capacity: 100 kg/hr to 1000 kg/hr (varies with model), Motor: 1 HP to 3 HP, single or three phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/huller-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Huller-Machine.jpg</image:loc>
+      <image:title>Huller Machine</image:title>
+      <image:caption>Huller Machine - Capacity: 100 kg/hr to 1000 kg/hr (varies with model), Motor: 2 HP to 5 HP, single or three phase. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/oil-expeller-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Oil-Expeller-Machine.jpg</image:loc>
+      <image:title>Oil Expeller Machine</image:title>
+      <image:caption>Oil Expeller Machine - Capacity: 10 kg to 100 kg per hour (varies by model), Material: Stainless Steel / Mild Steel. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/rotary-oil-expeller-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Rotary-Oil-Expeller-Machine.jpg</image:loc>
+      <image:title>Rotary Oil Expeller Machine</image:title>
+      <image:caption>Rotary Oil Expeller Machine - Capacity: 15 to 25 kg per hour (varies by seed type), Oil Yield: 35% - 45% depending on seed. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/wooden-chekku-rotary-oil-expeller-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Wooden-Chekku-Rotary-Oil-Expeller-Machine.jpg</image:loc>
+      <image:title>Wooden Chekku (Rotary Oil Expeller Machine)</image:title>
+      <image:caption>Wooden Chekku (Rotary Oil Expeller Machine) - Capacity: 15 - 25 kg per hour (varies with seed type). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/coconut-milk-extractor-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Coconut-Milk-Extractor-Machine.jpg</image:loc>
+      <image:title>Coconut Milk Extractor Machine</image:title>
+      <image:caption>Coconut Milk Extractor Machine - Capacity: 20 kg to 200 kg per hour (varies by model). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/chilli-and-onion-cutter-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Chilli-and-Onion-Cutter-Machine.jpg</image:loc>
+      <image:title>Chilli And Onion Cutter Machine</image:title>
+      <image:caption>Chilli And Onion Cutter Machine - Capacity: 40 kg to 200 kg per hour (depending on model), Operation: Semi-Automatic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/meat-mincer-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Meat-Mincer-Machine.jpg</image:loc>
+      <image:title>Meat Mincer Machine</image:title>
+      <image:caption>Meat Mincer Machine - Capacity: 30 kg to 300 kg per hour (varies by model), Operation: Semi-Automatic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/bread-slicer-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Bread-Slicer-Machine.jpg</image:loc>
+      <image:title>Bread Slicer Machine</image:title>
+      <image:caption>Bread Slicer Machine - Capacity: 200 - 300 loaves per hour (approx.), Motor Power: 0.5 HP, Operation Type: Semi-Automatic. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/deep-fryer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Deep-Fryer.jpg</image:loc>
+      <image:title>Deep Fryer</image:title>
+      <image:caption>Deep Fryer - Oil Tank Capacity: 10 to 30 litres (approx.), Heating Power: 3 kW to 6 kW (depending on model size). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/bakery-equipment/cotton-candy-machine-sugar-candy-machine/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cotton-Candy-Machine.jpg</image:loc>
+      <image:title>Cotton Candy Machine (Sugar Candy Machine)</image:title>
+      <image:caption>Cotton Candy Machine (Sugar Candy Machine) - Output: 100 - 150 cones per hour (approx., depending on operator). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/dosa-tawa/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Commercial-Dosa-Tawa.jpg</image:loc>
+      <image:title>Dosa Tawa</image:title>
+      <image:caption>Dosa Tawa - Cooking Capacity: 6 - 8 dosas at a time on a 3 × 2 ft plate (approx.), Model: Basic Dosa Tawa. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/cone-model-instant-rice-grinder/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cone-Model-Instant-Rice-Grinder.jpg</image:loc>
+      <image:title>Cone Model Instant Rice Grinder</image:title>
+      <image:caption>Cone Model Instant Rice Grinder - Capacity: 40 - 50 kg per hour, Motor Power: 1.5 HP or 2 HP (depending on model). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/cyclone-pulverizer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Cyclone-Pulveriser.jpg</image:loc>
+      <image:title>Cyclone Pulverizer</image:title>
+      <image:caption>Cyclone Pulverizer - Capacity: 100 - 150 kg per hour (varies by material and mesh size), Motor Power: 10 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/tray-type-pulverizer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Tray-Type-Pulveriser.jpg</image:loc>
+      <image:title>Tray Type Pulverizer</image:title>
+      <image:caption>Tray Type Pulverizer - Capacity: 30 - 80 kg per hour, depending on model and material, Motor Power: 2 HP, 3 HP and 5 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/plate-mill-pulverizer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Plate-Mill-Pulveriser.jpg</image:loc>
+      <image:title>Plate Mill Pulverizer</image:title>
+      <image:caption>Plate Mill Pulverizer - Capacity: 80 kg per hour (5 HP); 100 kg per hour (7.5 HP), Motor Power: 5 HP and 7.5 HP. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/hotel-equipment/atta-kneader/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Atta-Kneader.jpg</image:loc>
+      <image:title>Atta Kneader</image:title>
+      <image:caption>Atta Kneader - Motor Power: 0.5 HP (3 kg and 5 kg), 1 HP (10 kg), 1.5 HP (15 kg), 2.5 HP (20 kg and 25 kg), 3 HP (30 kg). By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kovailakshmi.in/agri-machineries/tray-dryer/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://kovailakshmi.in/KITCHENPRODUCTS/Tray-Dryer.jpg</image:loc>
+      <image:title>Tray Dryer</image:title>
+      <image:caption>Tray Dryer - Power Consumption: 800 W (10-tray); 1,000 W (12-tray), Tray Material: SS 304, Body Material: SS 201. By Kovai Lakshmi Grinders, Coimbatore.</image:caption>
+    </image:image>
   </url>
   <!-- RESOURCES:START (resource posts – maintained automatically by the website admin) -->
   <url>
